@@ -4,11 +4,11 @@
 
 <br><br>
 
-<a href="https://www.dotgist.org"><img src="https://raw.githubusercontent.com/ORG_NAME/.github/main/profile/assets/btn-website.png" alt="Website" height="44"></a>
+<a href="https://www.dotgist.org"><img src="https://raw.githubusercontent.com/oxinaut/.github/main/profile/assets/btn-website.png" alt="Website" height="44"></a>
 &nbsp;
-<a href="https://discord.dotgist.org"><img src="https://raw.githubusercontent.com/ORG_NAME/.github/main/profile/assets/btn-discord.png" alt="Discord" height="44"></a>
+<a href="https://discord.dotgist.org"><img src="https://raw.githubusercontent.com/oxinaut/.github/main/profile/assets/btn-discord.png" alt="Discord" height="44"></a>
 &nbsp;
-<a href="#contribute"><img src="https://raw.githubusercontent.com/ORG_NAME/.github/main/profile/assets/btn-contribute.png" alt="Contribute" height="44"></a>
+<a href="#contribute"><img src="https://raw.githubusercontent.com/oxinaut/.github/main/profile/assets/btn-contribute.png" alt="Contribute" height="44"></a>
 
 </div>
 
