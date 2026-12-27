@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ORG_NAME/.github/main/profile/assets/banner.png" alt="Oxinaut, a web browser written in Rust" width="100%">
+<img src="https://raw.githubusercontent.com/oxinaut/.github/main/profile/assets/banner.png" alt="Oxinaut, a web browser written in Rust" width="100%">
 
 <br><br>
 
@@ -17,9 +17,9 @@
 ## What we're aiming for
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ORG_NAME/.github/main/profile/assets/card-rust.png" alt="Rust: written entirely in Rust" width="32%">
-  <img src="https://raw.githubusercontent.com/ORG_NAME/.github/main/profile/assets/card-motion.png" alt="Motion: smooth interface animations" width="32%">
-  <img src="https://raw.githubusercontent.com/ORG_NAME/.github/main/profile/assets/card-speed.png" alt="Speed: animations without the lag" width="32%">
+  <img src="https://raw.githubusercontent.com/oxinaut/.github/main/profile/assets/card-rust.png" alt="Rust: written entirely in Rust" width="32%">
+  <img src="https://raw.githubusercontent.com/oxinaut/.github/main/profile/assets/card-motion.png" alt="Motion: smooth interface animations" width="32%">
+  <img src="https://raw.githubusercontent.com/oxinaut/.github/main/profile/assets/card-speed.png" alt="Speed: animations without the lag" width="32%">
 </p>
 
 ## Contribute
